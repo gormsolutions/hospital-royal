@@ -173,6 +173,12 @@ app_license = "MIT"
 
 # ignore_links_on_delete = ["Communication", "ToDo"]
 
+fixtures = [
+    {"dt": "Client Script", "filters": [["module", "=", "Gormsolutions Mobile App"]]},
+    {"dt": "Custom Field", "filters": [["module", "=", "Gormsolutions Mobile App"]]},
+    
+]
+
 # Request Events
 # ----------------
 # before_request = ["gormsolutions_mobile_app.utils.before_request"]
